@@ -1,0 +1,766 @@
+{
+ "categories": [
+  "Sejarah Pancasila",
+  "Perumusan Pancasila",
+  "Tokoh perumus",
+  "Lima sila",
+  "Kedudukan dan fungsi",
+  "Nilai Pancasila",
+  "Penerapan Pancasila",
+  "BPUPKI dan PPKI",
+  "Piagam Jakarta",
+  "Pengetahuan umum"
+ ],
+ "questions": [
+  {
+   "id": "Q0001",
+   "category": "Sejarah Pancasila",
+   "difficulty": "Mudah",
+   "question": "Kapan Hari Lahir Pancasila diperingati setiap tahun?",
+   "options": [
+    "28 Oktober",
+    "17 Agustus",
+    "1 Juni",
+    "18 Agustus"
+   ],
+   "answer": 2,
+   "explanation": "Hari Lahir Pancasila diperingati 1 Juni, merujuk pidato Soekarno di sidang BPUPKI 1 Juni 1945 dan ditetapkan melalui Keppres No. 24 Tahun 2016.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0002",
+   "category": "Sejarah Pancasila",
+   "difficulty": "Mudah",
+   "question": "Kapan Proklamasi Kemerdekaan Indonesia dibacakan?",
+   "options": [
+    "17 Agustus 1945",
+    "22 Juni 1945",
+    "18 Agustus 1945",
+    "1 Juni 1945"
+   ],
+   "answer": 0,
+   "explanation": "Proklamasi dibacakan oleh Soekarno-Hatta pada 17 Agustus 1945.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0003",
+   "category": "Sejarah Pancasila",
+   "difficulty": "Sedang",
+   "question": "Pada tanggal berapa Pancasila ditetapkan sebagai dasar negara dalam Pembukaan UUD 1945?",
+   "options": [
+    "18 Agustus 1945",
+    "1 Juni 1945",
+    "7 Agustus 1945",
+    "17 Agustus 1945"
+   ],
+   "answer": 0,
+   "explanation": "Sidang PPKI 18 Agustus 1945 menetapkan UUD 1945 beserta Pembukaannya yang memuat Pancasila.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0004",
+   "category": "Sejarah Pancasila",
+   "difficulty": "Sedang",
+   "question": "Setelah Jepang menyerah kepada Sekutu, peristiwa apa yang terjadi pada 16 Agustus 1945?",
+   "options": [
+    "Sidang PPKI pertama",
+    "Sidang pertama BPUPKI",
+    "Pembentukan Panitia Sembilan",
+    "Peristiwa Rengasdengklok"
+   ],
+   "answer": 3,
+   "explanation": "Golongan muda membawa Soekarno dan Hatta ke Rengasdengklok pada 16 Agustus 1945.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0005",
+   "category": "Sejarah Pancasila",
+   "difficulty": "Sulit",
+   "question": "Dekrit Presiden 5 Juli 1959 menetapkan kembali berlakunya...",
+   "options": [
+    "Konstitusi RIS 1949",
+    "UUDS 1950",
+    "Piagam Jakarta sebagai konstitusi",
+    "UUD 1945"
+   ],
+   "answer": 3,
+   "explanation": "Dekrit 5 Juli 1959 membubarkan Konstituante dan memberlakukan kembali UUD 1945.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0006",
+   "category": "Sejarah Pancasila",
+   "difficulty": "Sulit",
+   "question": "Ketetapan MPR yang menegaskan Pancasila sebagai dasar negara pada masa Reformasi adalah...",
+   "options": [
+    "Tap MPR No. XX/MPRS/1966",
+    "Tap MPR No. XVIII/MPR/1998",
+    "Tap MPR No. I/MPR/2003",
+    "Tap MPR No. II/MPR/1978"
+   ],
+   "answer": 1,
+   "explanation": "Tap MPR XVIII/MPR/1998 menegaskan Pancasila sebagai dasar negara dan mencabut Tap P4.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0007",
+   "category": "Perumusan Pancasila",
+   "difficulty": "Mudah",
+   "question": "Siapa tokoh yang menyampaikan pidato tentang dasar negara pada 1 Juni 1945?",
+   "options": [
+    "Soepomo",
+    "Mohammad Yamin",
+    "Soekarno",
+    "Mohammad Hatta"
+   ],
+   "answer": 2,
+   "explanation": "Pidato 1 Juni 1945 oleh Soekarno memperkenalkan istilah Pancasila.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0008",
+   "category": "Perumusan Pancasila",
+   "difficulty": "Sedang",
+   "question": "Lima dasar yang diusulkan Soekarno pada 1 Juni 1945 adalah Kebangsaan, Internasionalisme, Mufakat, Kesejahteraan sosial, dan...",
+   "options": [
+    "Ketuhanan",
+    "Keadilan hukum",
+    "Persatuan",
+    "Kemanusiaan"
+   ],
+   "answer": 0,
+   "explanation": "Dasar kelima dalam pidato Soekarno adalah Ketuhanan yang berkebudayaan.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0009",
+   "category": "Perumusan Pancasila",
+   "difficulty": "Sedang",
+   "question": "Soekarno menyebut bahwa lima dasar itu dapat diperas menjadi tiga, yaitu...",
+   "options": [
+    "Ekasila",
+    "Pancadharma",
+    "Dwisila",
+    "Trisila"
+   ],
+   "answer": 3,
+   "explanation": "Trisila: sosio-nasionalisme, sosio-demokrasi, dan Ketuhanan. Perasan terakhir disebut Ekasila (gotong royong).",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0010",
+   "category": "Perumusan Pancasila",
+   "difficulty": "Sedang",
+   "question": "Soekarno menyebut perasan tunggal dari Pancasila dengan istilah...",
+   "options": [
+    "Trisila",
+    "Ekasila (gotong royong)",
+    "Dwisila",
+    "Panca Dharma"
+   ],
+   "answer": 1,
+   "explanation": "Dalam pidato 1 Juni 1945, perasan terakhir adalah Ekasila, yaitu gotong royong.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0011",
+   "category": "Perumusan Pancasila",
+   "difficulty": "Sulit",
+   "question": "Panitia Sembilan dibentuk untuk...",
+   "options": [
+    "Memilih presiden dan wakil presiden",
+    "Mempersiapkan proklamasi",
+    "Merumuskan kembali dasar negara dari berbagai usulan",
+    "Menyusun batang tubuh UUD"
+   ],
+   "answer": 2,
+   "explanation": "Panitia Sembilan merumuskan naskah yang kemudian dikenal sebagai Piagam Jakarta.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0012",
+   "category": "Perumusan Pancasila",
+   "difficulty": "Sulit",
+   "question": "Konsep negara integralistik dikemukakan oleh...",
+   "options": [
+    "Agus Salim",
+    "Soepomo",
+    "Wahid Hasyim",
+    "Mohammad Yamin"
+   ],
+   "answer": 1,
+   "explanation": "Soepomo menyampaikan gagasan negara integralistik pada 31 Mei 1945.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0013",
+   "category": "Tokoh perumus",
+   "difficulty": "Mudah",
+   "question": "Siapa Ketua Panitia Sembilan?",
+   "options": [
+    "Agus Salim",
+    "Soekarno",
+    "Mohammad Hatta",
+    "Mohammad Yamin"
+   ],
+   "answer": 1,
+   "explanation": "Soekarno memimpin Panitia Sembilan.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0014",
+   "category": "Tokoh perumus",
+   "difficulty": "Sedang",
+   "question": "Siapa yang menyampaikan pidato di sidang BPUPKI pada 29 Mei 1945?",
+   "options": [
+    "Soekarno",
+    "Soepomo",
+    "Mohammad Hatta",
+    "Mohammad Yamin"
+   ],
+   "answer": 3,
+   "explanation": "Pada 29 Mei 1945 Yamin menyampaikan lima asas dasar negara.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0015",
+   "category": "Tokoh perumus",
+   "difficulty": "Sedang",
+   "question": "Siapa satu-satunya anggota Panitia Sembilan yang beragama Kristen?",
+   "options": [
+    "Abdul Kahar Muzakir",
+    "A.A. Maramis",
+    "Abikoesno Tjokrosoejoso",
+    "Ahmad Soebardjo"
+   ],
+   "answer": 1,
+   "explanation": "A.A. Maramis berasal dari Manado dan beragama Kristen.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0016",
+   "category": "Tokoh perumus",
+   "difficulty": "Mudah",
+   "question": "Siapa yang menjabat Ketua BPUPKI?",
+   "options": [
+    "Soekarno",
+    "Mohammad Hatta",
+    "Soepomo",
+    "dr. K.R.T. Radjiman Wedyodiningrat"
+   ],
+   "answer": 3,
+   "explanation": "Ketua BPUPKI adalah dr. Radjiman Wedyodiningrat.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0017",
+   "category": "Tokoh perumus",
+   "difficulty": "Sedang",
+   "question": "Siapa Menteri Agama yang berasal dari anggota Panitia Sembilan?",
+   "options": [
+    "Wahid Hasyim",
+    "Abikoesno Tjokrosoejoso",
+    "Abdul Kahar Muzakir",
+    "Agus Salim"
+   ],
+   "answer": 0,
+   "explanation": "Wahid Hasyim menjabat Menteri Agama pada 1949-1952.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0018",
+   "category": "Tokoh perumus",
+   "difficulty": "Sulit",
+   "question": "Lima asas dasar negara Yamin dimulai dengan...",
+   "options": [
+    "Kesejahteraan Rakyat",
+    "Peri Kerakyatan",
+    "Peri Ketuhanan",
+    "Peri Kebangsaan"
+   ],
+   "answer": 3,
+   "explanation": "Urutan Yamin: Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0019",
+   "category": "Tokoh perumus",
+   "difficulty": "Sulit",
+   "question": "Tokoh yang kemudian menjadi Menteri Luar Negeri pertama RI dan anggota Panitia Sembilan adalah...",
+   "options": [
+    "Mohammad Yamin",
+    "Wahid Hasyim",
+    "Ahmad Soebardjo",
+    "A.A. Maramis"
+   ],
+   "answer": 2,
+   "explanation": "Ahmad Soebardjo menjadi Menteri Luar Negeri pertama Indonesia.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0020",
+   "category": "Lima sila",
+   "difficulty": "Mudah",
+   "question": "Bunyi sila pertama Pancasila adalah...",
+   "options": [
+    "Ketuhanan Yang Maha Esa",
+    "Kemanusiaan yang adil dan beradab",
+    "Keadilan sosial bagi seluruh rakyat Indonesia",
+    "Persatuan Indonesia"
+   ],
+   "answer": 0,
+   "explanation": "Sila pertama: Ketuhanan Yang Maha Esa.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0021",
+   "category": "Lima sila",
+   "difficulty": "Mudah",
+   "question": "Bunyi sila ketiga Pancasila adalah...",
+   "options": [
+    "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+    "Kemanusiaan yang adil dan beradab",
+    "Persatuan Indonesia",
+    "Ketuhanan Yang Maha Esa"
+   ],
+   "answer": 2,
+   "explanation": "Sila ketiga: Persatuan Indonesia.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0022",
+   "category": "Lima sila",
+   "difficulty": "Mudah",
+   "question": "Lambang sila kedua dalam Garuda Pancasila adalah...",
+   "options": [
+    "Pohon beringin",
+    "Bintang",
+    "Rantai",
+    "Padi dan kapas"
+   ],
+   "answer": 2,
+   "explanation": "Rantai melambangkan kemanusiaan yang adil dan beradab.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0023",
+   "category": "Lima sila",
+   "difficulty": "Mudah",
+   "question": "Lambang sila keempat adalah...",
+   "options": [
+    "Bintang",
+    "Kepala banteng",
+    "Pohon beringin",
+    "Rantai"
+   ],
+   "answer": 1,
+   "explanation": "Kepala banteng melambangkan kerakyatan.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0024",
+   "category": "Lima sila",
+   "difficulty": "Mudah",
+   "question": "Lambang sila kelima adalah...",
+   "options": [
+    "Padi dan kapas",
+    "Rantai",
+    "Pohon beringin",
+    "Kepala banteng"
+   ],
+   "answer": 0,
+   "explanation": "Padi dan kapas melambangkan keadilan sosial.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0025",
+   "category": "Lima sila",
+   "difficulty": "Sedang",
+   "question": "Sila yang berlambang pohon beringin adalah sila ke-...",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "Pohon beringin melambangkan Persatuan Indonesia, sila ketiga.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0026",
+   "category": "Lima sila",
+   "difficulty": "Sedang",
+   "question": "Sila yang berbunyi \"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan\" adalah sila ke-...",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "Itu adalah sila keempat.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0027",
+   "category": "Kedudukan dan fungsi",
+   "difficulty": "Mudah",
+   "question": "Pancasila terdapat dalam Pembukaan UUD 1945 pada alinea ke-...",
+   "options": [
+    "Tiga",
+    "Satu",
+    "Empat",
+    "Dua"
+   ],
+   "answer": 2,
+   "explanation": "Rumusan Pancasila termuat pada alinea keempat Pembukaan UUD 1945.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0028",
+   "category": "Kedudukan dan fungsi",
+   "difficulty": "Sedang",
+   "question": "Pancasila sebagai \"cara pandang bangsa dalam menjalani kehidupan\" berkedudukan sebagai...",
+   "options": [
+    "Dasar negara",
+    "Sumber hukum tertinggi",
+    "Lambang negara",
+    "Pandangan hidup bangsa"
+   ],
+   "answer": 3,
+   "explanation": "Sebagai pandangan hidup, Pancasila menjadi pedoman bersikap dan bertindak.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0029",
+   "category": "Kedudukan dan fungsi",
+   "difficulty": "Sedang",
+   "question": "Pancasila sebagai sumber dari segala sumber hukum negara menunjukkan kedudukan Pancasila sebagai...",
+   "options": [
+    "Perjanjian internasional",
+    "Pandangan hidup pribadi",
+    "Dasar negara",
+    "Semboyan negara"
+   ],
+   "answer": 2,
+   "explanation": "Seluruh peraturan perundang-undangan harus bersumber dan tidak bertentangan dengan Pancasila.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0030",
+   "category": "Kedudukan dan fungsi",
+   "difficulty": "Sulit",
+   "question": "Pancasila sebagai ideologi terbuka berarti...",
+   "options": [
+    "Menolak semua pengaruh luar",
+    "Dapat diganti kapan saja",
+    "Hanya berlaku bagi pemerintah",
+    "Terbuka terhadap perkembangan zaman tanpa mengubah nilai dasarnya"
+   ],
+   "answer": 3,
+   "explanation": "Nilai dasar tetap, nilai instrumental dan praksis dapat berkembang.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0031",
+   "category": "Nilai Pancasila",
+   "difficulty": "Mudah",
+   "question": "Nilai dasar Pancasila bersifat...",
+   "options": [
+    "Tetap dan tidak berubah",
+    "Hanya berlaku sementara",
+    "Ditentukan per daerah",
+    "Berubah setiap pemerintahan"
+   ],
+   "answer": 0,
+   "explanation": "Nilai dasar adalah hakikat sila-sila Pancasila yang bersifat tetap.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0032",
+   "category": "Nilai Pancasila",
+   "difficulty": "Sedang",
+   "question": "Undang-undang dan peraturan pelaksana merupakan contoh nilai...",
+   "options": [
+    "Praksis",
+    "Instrumental",
+    "Kultural",
+    "Dasar"
+   ],
+   "answer": 1,
+   "explanation": "Nilai instrumental adalah penjabaran nilai dasar dalam bentuk norma/peraturan.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0033",
+   "category": "Nilai Pancasila",
+   "difficulty": "Sedang",
+   "question": "Pelaksanaan nyata nilai Pancasila dalam kehidupan sehari-hari disebut nilai...",
+   "options": [
+    "Praksis",
+    "Filosofis",
+    "Dasar",
+    "Instrumental"
+   ],
+   "answer": 0,
+   "explanation": "Nilai praksis adalah pengamalan nilai dalam perilaku nyata.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0034",
+   "category": "Nilai Pancasila",
+   "difficulty": "Sedang",
+   "question": "Nilai yang paling sesuai dengan sila kedua adalah...",
+   "options": [
+    "Menghormati martabat manusia",
+    "Keadilan ekonomi",
+    "Gotong royong dalam bermusyawarah",
+    "Toleransi beribadah"
+   ],
+   "answer": 0,
+   "explanation": "Sila kedua menekankan kemanusiaan, kesetaraan, dan penghormatan martabat manusia.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0035",
+   "category": "Penerapan Pancasila",
+   "difficulty": "Mudah",
+   "question": "Menghormati teman yang berbeda agama merupakan pengamalan sila ke-...",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Toleransi beragama sesuai sila Ketuhanan Yang Maha Esa.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0036",
+   "category": "Penerapan Pancasila",
+   "difficulty": "Mudah",
+   "question": "Mengutamakan musyawarah untuk memilih ketua kelas merupakan pengamalan sila ke-...",
+   "options": [
+    "3",
+    "5",
+    "4",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Musyawarah sesuai sila keempat.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0037",
+   "category": "Penerapan Pancasila",
+   "difficulty": "Sedang",
+   "question": "Membantu korban bencana tanpa membedakan suku dan agama merupakan pengamalan sila ke-...",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Menolong sesama tanpa diskriminasi mencerminkan sila Kemanusiaan yang adil dan beradab.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0038",
+   "category": "Penerapan Pancasila",
+   "difficulty": "Sedang",
+   "question": "Memaksakan kehendak dalam rapat tanpa mendengar pendapat orang lain bertentangan dengan sila ke-...",
+   "options": [
+    "3",
+    "4",
+    "1",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "Perilaku itu bertentangan dengan semangat musyawarah mufakat.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0039",
+   "category": "Penerapan Pancasila",
+   "difficulty": "Sedang",
+   "question": "Mengutamakan kepentingan kelompok sendiri dan merendahkan suku lain bertentangan dengan sila ke-...",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Perilaku itu melemahkan persatuan Indonesia.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0040",
+   "category": "Penerapan Pancasila",
+   "difficulty": "Sulit",
+   "question": "Membagi hasil kerja kelompok secara adil sesuai kontribusi merupakan contoh penerapan sila ke-...",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "Keadilan sosial berarti bersikap adil dan menghargai hak serta kewajiban.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0041",
+   "category": "BPUPKI dan PPKI",
+   "difficulty": "Mudah",
+   "question": "Kepanjangan BPUPKI adalah...",
+   "options": [
+    "Badan Persiapan Umum Pembentukan Kemerdekaan Indonesia",
+    "Badan Penyusun Undang-undang Pokok Kemerdekaan Indonesia",
+    "Badan Pemersatu Usaha Persiapan Kemerdekaan Indonesia",
+    "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia"
+   ],
+   "answer": 3,
+   "explanation": "BPUPKI dibentuk Jepang untuk menyelidiki usaha persiapan kemerdekaan.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0042",
+   "category": "BPUPKI dan PPKI",
+   "difficulty": "Mudah",
+   "question": "Siapa Ketua dan Wakil Ketua PPKI?",
+   "options": [
+    "Hatta dan Soebardjo",
+    "Radjiman dan Soekarno",
+    "Soepomo dan Yamin",
+    "Soekarno dan Mohammad Hatta"
+   ],
+   "answer": 3,
+   "explanation": "PPKI dibentuk 7 Agustus 1945, diketuai Soekarno dengan wakil Mohammad Hatta.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0043",
+   "category": "BPUPKI dan PPKI",
+   "difficulty": "Sedang",
+   "question": "Sidang pertama BPUPKI berlangsung pada...",
+   "options": [
+    "29 Mei - 1 Juni 1945",
+    "10 - 17 Juli 1945",
+    "7 Agustus 1945",
+    "18 Agustus 1945"
+   ],
+   "answer": 0,
+   "explanation": "Sidang pertama membahas dasar negara.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0044",
+   "category": "BPUPKI dan PPKI",
+   "difficulty": "Sedang",
+   "question": "Sidang kedua BPUPKI (10-17 Juli 1945) terutama membahas...",
+   "options": [
+    "Rancangan UUD, wilayah, dan kewarganegaraan",
+    "Pemilihan presiden",
+    "Dasar negara saja",
+    "Proklamasi kemerdekaan"
+   ],
+   "answer": 0,
+   "explanation": "Sidang kedua fokus pada rancangan UUD dan hal-hal pokok kenegaraan.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0045",
+   "category": "BPUPKI dan PPKI",
+   "difficulty": "Sedang",
+   "question": "Hasil utama sidang PPKI 18 Agustus 1945 adalah...",
+   "options": [
+    "Membacakan proklamasi",
+    "Membubarkan BPUPKI",
+    "Membentuk Panitia Sembilan",
+    "Mengesahkan UUD 1945 dan memilih presiden serta wakil presiden"
+   ],
+   "answer": 3,
+   "explanation": "PPKI mengesahkan UUD 1945 dan memilih Soekarno-Hatta.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0046",
+   "category": "Piagam Jakarta",
+   "difficulty": "Mudah",
+   "question": "Piagam Jakarta ditandatangani pada tanggal...",
+   "options": [
+    "22 Juni 1945",
+    "18 Agustus 1945",
+    "17 Agustus 1945",
+    "1 Juni 1945"
+   ],
+   "answer": 0,
+   "explanation": "Piagam Jakarta dihasilkan Panitia Sembilan pada 22 Juni 1945.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0047",
+   "category": "Piagam Jakarta",
+   "difficulty": "Sedang",
+   "question": "Sila pertama dalam Piagam Jakarta mengandung kalimat...",
+   "options": [
+    "Yang berkebudayaan",
+    "Dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya",
+    "Yang Maha Esa",
+    "Atas berkat rahmat Tuhan"
+   ],
+   "answer": 1,
+   "explanation": "Rumusan itu kemudian diubah pada 18 Agustus 1945 menjadi Ketuhanan Yang Maha Esa.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0048",
+   "category": "Pengetahuan umum",
+   "difficulty": "Mudah",
+   "question": "Semboyan pada pita Garuda Pancasila adalah...",
+   "options": [
+    "Bhinneka Tunggal Ika",
+    "Tut Wuri Handayani",
+    "Indonesia Raya",
+    "Merdeka atau Mati"
+   ],
+   "answer": 0,
+   "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0049",
+   "category": "Pengetahuan umum",
+   "difficulty": "Mudah",
+   "question": "Garuda Pancasila memiliki bulu sayap sebanyak...",
+   "options": [
+    "45 helai",
+    "5 helai",
+    "8 helai",
+    "17 helai"
+   ],
+   "answer": 3,
+   "explanation": "Sayap 17, ekor 8, pangkal ekor 19, leher 45 melambangkan 17 Agustus 1945.",
+   "source": "BPIP; ANRI; UUD 1945"
+  },
+  {
+   "id": "Q0050",
+   "category": "Pengetahuan umum",
+   "difficulty": "Sedang",
+   "question": "Perisai di dada Garuda Pancasila berisi...",
+   "options": [
+    "Peta Indonesia",
+    "Tulisan Pancasila",
+    "Lima lambang sila",
+    "Lima bintang"
+   ],
+   "answer": 2,
+   "explanation": "Perisai memuat lambang kelima sila.",
+   "source": "BPIP; ANRI; UUD 1945"
+  }
+ ]
+}

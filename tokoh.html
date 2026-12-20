@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tokoh | Pancasila Digital</title><meta name="description" content="Tokoh perumus Pancasila.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/tokoh.css"></head>
+<body><a class="skip" href="#main">Lewati ke konten</a><div id="site-header"></div>
+<main id="main">
+
+<section><div class="wrap"><h1>Tokoh Perumus</h1><div class="row"><div><label for="q">Cari tokoh</label><input id="q" type="search" placeholder="Nama atau peran"></div><div><label for="f">Filter</label><select id="f"><option value="">Semua</option><option value="9">Anggota Panitia Sembilan</option><option value="p">Pembicara sidang BPUPKI</option></select></div></div>
+<div class="grid" id="list" style="margin-top:20px"></div><p class="msg info" id="empty" hidden>Tidak ada tokoh yang cocok. Ubah kata kunci atau filter.</p></div>
+<dialog id="dlg"></dialog></section>
+</main><div id="site-footer"></div><button class="btn top" id="top" aria-label="Kembali ke atas">↑ Atas</button>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/storage.js"></script><script src="js/supabase.js"></script><script src="js/main.js"></script><script src="js/figures.js"></script>
+</body></html>

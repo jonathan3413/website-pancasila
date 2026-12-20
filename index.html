@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beranda | Pancasila Digital</title><meta name="description" content="Belajar Pancasila: sejarah, materi, tokoh, dan kuis interaktif.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><a class="skip" href="#main">Lewati ke konten</a><div id="site-header"></div>
+<main id="main">
+
+<section class="hero"><div class="wrap"><div><h1>Mengenal Pancasila, Memahami Indonesia</h1><p class="muted">Belajar sejarah, makna lima sila, tokoh perumus, lalu uji pemahaman lewat kuis.</p><div class="acts"><a class="btn" href="materi.html">Mulai Belajar</a><a class="btn o" href="kuis.html">Coba Kuis</a></div></div>
+<svg viewBox="0 0 240 240" role="img" aria-label="Bintang dalam lingkaran merah, simbol sila pertama"><circle cx="120" cy="120" r="110" fill="#F9EEEE"/><circle cx="120" cy="120" r="80" fill="#C83232"/><polygon fill="#fff" points="120,66 134,104 174,104 142,128 154,166 120,143 86,166 98,128 66,104 106,104"/></svg></div></section>
+<section class="alt"><div class="wrap"><h2>Lima sila</h2><div class="grid" id="silas"></div></div></section>
+<section><div class="wrap"><h2>Sekilas sejarah</h2><p>Pancasila dirumuskan dalam sidang BPUPKI (29 Mei–1 Juni 1945), dimatangkan Panitia Sembilan (22 Juni 1945), dan ditetapkan dalam sidang PPKI pada 18 Agustus 1945.</p><a class="btn o" href="sejarah.html">Lihat timeline lengkap</a></div></section>
+<section class="alt"><div class="wrap"><h2>Statistik</h2><div class="grid" id="stats"></div><p class="muted" id="statnote"></p></div></section><section class="alt" id="komentar"><div class="wrap"><h2>Komentar pengunjung</h2><p class="muted">Pesan Anda tersimpan di database bersama dan terlihat oleh semua pengunjung.</p><div id="comments"></div></div></section>
+</main><div id="site-footer"></div><button class="btn top" id="top" aria-label="Kembali ke atas">↑ Atas</button>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/storage.js"></script><script src="js/supabase.js"></script><script src="js/main.js"></script><script src="js/comments.js"></script>
+</body></html>

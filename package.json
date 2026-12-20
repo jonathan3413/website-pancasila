@@ -1,0 +1,1 @@
+{"name":"pancasila-digital","version":"1.0.0","private":true,"scripts":{"build":"node scripts/build.js","test":"node scripts/build.js && node scripts/check.js","dev":"npx --yes serve ."},"license":"MIT"}

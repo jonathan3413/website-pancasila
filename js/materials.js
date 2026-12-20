@@ -1,0 +1,30 @@
+(function () {
+  const D = [
+    ['Konsep dasar', [
+      ['Pengertian', 'Pancasila berasal dari kata Sanskerta panca (lima) dan sila (dasar). Pancasila adalah lima dasar yang menjadi landasan hidup berbangsa dan bernegara Indonesia.'],
+      ['Kedudukan', 'Pancasila berkedudukan sebagai dasar negara, ideologi nasional, pandangan hidup bangsa, dan sumber dari segala sumber hukum.'],
+      ['Fungsi', 'Pancasila menjadi pedoman penyelenggaraan negara, pemersatu bangsa, sumber nilai dalam menyusun peraturan, dan penuntun perilaku warga.'],
+      ['Dasar negara', 'Pancasila menjadi landasan penyusunan konstitusi dan seluruh peraturan perundang-undangan. Rumusannya tercantum pada alinea keempat Pembukaan UUD 1945.'],
+      ['Ideologi negara', 'Pancasila adalah ideologi terbuka: nilai dasarnya tetap, sedangkan penjabarannya dapat berkembang mengikuti zaman.'],
+      ['Pandangan hidup', 'Pancasila menjadi pegangan dalam bersikap dan mengambil keputusan, baik oleh warga maupun penyelenggara negara.'],
+      ['Nilai dasar, instrumental, praksis', 'Nilai dasar: hakikat kelima sila yang bersifat tetap. Nilai instrumental: penjabaran dalam norma dan peraturan. Nilai praksis: pengamalan nyata dalam kehidupan sehari-hari.']]],
+    ['Sila 1', [['Bunyi', 'Ketuhanan Yang Maha Esa'], ['Makna', 'Bangsa Indonesia mengakui adanya Tuhan Yang Maha Esa dan menjamin kebebasan setiap warga memeluk agama serta beribadah sesuai keyakinannya.'], ['Nilai', 'Keimanan, ketakwaan, toleransi, dan saling menghormati antarpemeluk agama.'], ['Keluarga', 'Beribadah bersama dan menghormati perbedaan keyakinan anggota keluarga besar.'], ['Sekolah/kampus', 'Memberi waktu dan tempat beribadah, serta tidak mengejek keyakinan teman.'], ['Masyarakat', 'Menjaga kerukunan umat beragama dan tidak menghalangi ibadah orang lain.'], ['Bertentangan', 'Memaksakan agama, menghina keyakinan lain, atau merusak tempat ibadah.']]],
+    ['Sila 2', [['Bunyi', 'Kemanusiaan yang adil dan beradab'], ['Makna', 'Setiap manusia memiliki martabat dan hak yang sama, serta diperlakukan secara adil dan beradab.'], ['Nilai', 'Kesetaraan, empati, keadilan, dan penghormatan hak asasi.'], ['Keluarga', 'Memperlakukan semua anggota keluarga dengan hormat tanpa kekerasan.'], ['Sekolah/kampus', 'Mencegah perundungan dan membantu teman yang kesulitan.'], ['Masyarakat', 'Membantu korban bencana tanpa membeda-bedakan latar belakang.'], ['Bertentangan', 'Perundungan, diskriminasi, dan kekerasan.']]],
+    ['Sila 3', [['Bunyi', 'Persatuan Indonesia'], ['Makna', 'Bangsa Indonesia menempatkan persatuan dan kepentingan bangsa di atas kepentingan golongan, dengan tetap menghargai keberagaman (Bhinneka Tunggal Ika).'], ['Nilai', 'Cinta tanah air, gotong royong, dan persatuan dalam keberagaman.'], ['Keluarga', 'Menggunakan bahasa dan tradisi daerah sekaligus menanamkan kebanggaan sebagai orang Indonesia.'], ['Sekolah/kampus', 'Berteman lintas suku, kerja kelompok yang inklusif, mengikuti upacara bendera.'], ['Masyarakat', 'Kerja bakti dan menjaga lingkungan bersama.'], ['Bertentangan', 'Memecah belah dengan isu SARA dan mengutamakan kelompok sendiri secara berlebihan.']]],
+    ['Sila 4', [['Bunyi', 'Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan'], ['Makna', 'Keputusan bersama diambil melalui musyawarah dengan akal sehat dan tanggung jawab, bukan dengan paksaan.'], ['Nilai', 'Demokrasi, musyawarah mufakat, dan tanggung jawab atas keputusan bersama.'], ['Keluarga', 'Membahas keputusan penting keluarga dengan mendengar semua pihak.'], ['Sekolah/kampus', 'Memilih pengurus organisasi secara demokratis dan menghargai perbedaan pendapat.'], ['Masyarakat', 'Mengikuti musyawarah warga dan menggunakan hak pilih.'], ['Bertentangan', 'Memaksakan kehendak, politik uang, dan mengabaikan hasil musyawarah.']]],
+    ['Sila 5', [['Bunyi', 'Keadilan sosial bagi seluruh rakyat Indonesia'], ['Makna', 'Seluruh rakyat berhak mendapat perlakuan adil di bidang hukum, ekonomi, pendidikan, dan kesejahteraan.'], ['Nilai', 'Keadilan, kerja keras, kepedulian, dan keseimbangan hak serta kewajiban.'], ['Keluarga', 'Membagi tugas rumah secara adil.'], ['Sekolah/kampus', 'Penilaian yang jujur dan berbagi sumber belajar.'], ['Masyarakat', 'Membantu warga kurang mampu dan menghargai hasil kerja orang lain.'], ['Bertentangan', 'Korupsi, pemerasan, dan sikap boros atau mengambil hak orang lain.']]]];
+  const tabs = document.getElementById('tabs'), panel = document.getElementById('panel'); let cur = +PD.store.get('materiCur', 0);
+  const done = () => PD.store.get('materi', []);
+  function draw() {
+    const d = done(); document.getElementById('pbar').style.width = d.length / D.length * 100 + '%'; document.getElementById('ptxt').textContent = d.length + ' dari ' + D.length + ' materi selesai (tersimpan di perangkat ini)';
+    tabs.innerHTML = D.map((x, i) => '<button role="tab" aria-selected="' + (i === cur) + '" class="' + (d.includes(i) ? 'done' : '') + '" data-i="' + i + '">' + x[0] + '</button>').join('');
+    tabs.querySelectorAll('button').forEach(b => b.onclick = () => { cur = +b.dataset.i; PD.store.set('materiCur', cur); draw(); });
+    panel.innerHTML = '<h2>' + D[cur][0] + (cur ? ': ' + PD.SILA[cur - 1].t.split(' ').slice(0, 3).join(' ') : '') + '</h2>' + D[cur][1].map((r, i) => '<details' + (i < 2 ? ' open' : '') + '><summary>' + r[0] + '</summary><div>' + PD.esc(r[1]) + '</div></details>').join('');
+    document.getElementById('prev').disabled = !cur; document.getElementById('next').disabled = cur === D.length - 1;
+    document.getElementById('done').textContent = d.includes(cur) ? 'Batalkan selesai' : 'Tandai selesai';
+  }
+  document.getElementById('prev').onclick = () => { cur--; PD.store.set('materiCur', cur); draw(); scrollTo({ top: 0 }); };
+  document.getElementById('next').onclick = () => { cur++; PD.store.set('materiCur', cur); draw(); scrollTo({ top: 0 }); };
+  document.getElementById('done').onclick = () => { const d = done(), i = d.indexOf(cur); i < 0 ? d.push(cur) : d.splice(i, 1); PD.store.set('materi', d); draw(); };
+  draw();
+})();
